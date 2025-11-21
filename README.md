@@ -2,6 +2,11 @@
 
 This is a simple example of authentication in Node done with [Passport.js](https://www.passportjs.org/).
 
+From:
+
+- <https://medium.com/@prashantramnyc/node-js-with-passport-authentication-simplified-76ca65ee91e5>
+- <https://embed.plnkr.co/plunk/u0qJBc>
+
 ## Dev installation
 
 1. Clone or download this repo
@@ -17,8 +22,3 @@ This is a simple example of authentication in Node done with [Passport.js](https
 - `/signup` - our signup page and post signup endpoint
 - `/secret` - our protected page; you must be logged in to view this route
 - `/logout` - our logout route
-
-From:
-
-- <https://medium.com/@prashantramnyc/node-js-with-passport-authentication-simplified-76ca65ee91e5>
-- <https://embed.plnkr.co/plunk/u0qJBc>
